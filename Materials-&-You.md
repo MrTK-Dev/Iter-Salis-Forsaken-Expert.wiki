@@ -16,9 +16,3 @@ Mystical Agriculture, Blood/Cutting Fluid, Mana/Orechid, Bees, Mekanism, Woot/DM
 
 * Ore --(Hammer|2-3x)--> Ore Piece --(Melter|2to1)--> Ingot
 * Ore --(Pulverizers|2x)--> Dust --(Melting|1x)--> Ingot
-
-
-## TODO List
-
-- [ ] Add ore piece, fluid & ore chunk to the class
-- [ ] Add missing ore parts for all metals
